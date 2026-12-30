@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PixelZone : jeux vidéo, PC gaming, technologie et guides pratiques.">
+<title>PixelZone — Gaming & Technologie</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#17243a;--text:#edf4ff;--muted:#a9b8ce;--blue:#48a8ff;--cyan:#5ce1e6;--line:#263750}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% -10%,#15345b 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080d18eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.45rem;font-weight:900;letter-spacing:-1px}.brand span{color:var(--cyan)}nav{display:flex;gap:22px;color:var(--muted);font-size:.94rem}nav a:hover,.textlink:hover{color:var(--cyan)}
+.menu{display:none;background:var(--panel);border:1px solid var(--line);color:white;padding:8px 12px;border-radius:9px}
+.hero{padding:82px 0 58px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}.eyebrow{color:var(--cyan);font-size:.8rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.03;letter-spacing:-3px;margin:14px 0 20px}.gradient{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.12rem;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{display:inline-block;padding:12px 18px;border-radius:11px;background:linear-gradient(110deg,#2586ed,#36c9d4);font-weight:800;color:#06111f}.btn.alt{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.hero-card{min-height:310px;border:1px solid #2d5478;border-radius:25px;padding:27px;background:linear-gradient(145deg,#173b63,#101a2d 62%);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 25px 70px #0006}.hero-icon{font-size:5.5rem;text-align:center;filter:drop-shadow(0 10px 18px #0008)}.hero-card strong{font-size:1.4rem}.hero-card p{color:#c1d5eb;margin:5px 0}
+section{padding:40px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}h2{font-size:1.8rem;letter-spacing:-.7px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(150deg,var(--panel),#0d1524);border:1px solid var(--line);border-radius:17px;padding:21px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#4389ba}.icon{font-size:2rem}.tag{display:inline-block;margin:12px 0 5px;padding:4px 9px;border-radius:20px;background:#1a3551;color:#8edcff;font-size:.73rem;font-weight:800}.card h3{margin:5px 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.93rem}.textlink{display:inline-block;color:var(--cyan);font-weight:700;margin-top:14px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:18px}.feature .card{padding:25px}.tip{border-left:3px solid var(--cyan);padding:12px 15px;background:#102338;border-radius:0 10px 10px 0;color:#d4e8fb;margin-top:17px}
+.newsletter{background:linear-gradient(110deg,#102b48,#12243a);border:1px solid #2b5575;border-radius:20px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.newsletter p{margin:4px 0 0;color:var(--muted)}footer{margin-top:45px;border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.notice{color:#9eafc6;font-size:.82rem;margin-top:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-card{min-height:230px}.grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#0b1220;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.newsletter{align-items:flex-start;flex-direction:column}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#accueil">PIXEL<span>ZONE</span></a>
+<nav id="nav"><a href="#gaming">Gaming</a><a href="#tech">Technologie</a><a href="#guides">Guides</a><a href="#apropos">À propos</a></nav>
+<button class="menu" id="menu" aria-label="Ouvrir le menu">☰</button>
+</div></header>
+<main id="accueil">
+<div class="wrap hero">
+<div><div class="eyebrow">Le rendez-vous des passionnés</div><h1>Le gaming passe<br>au <span class="gradient">niveau supérieur.</span></h1>
+<p class="lead">Jeux vidéo, PC gaming et nouvelles technologies : des explications simples, des guides utiles et les sujets à suivre pour rester dans la partie.</p>
+<div class="actions"><a class="btn" href="#gaming">Explorer le site</a><a class="btn alt" href="#guides">Voir les guides</a></div></div>
+<div class="hero-card"><div class="hero-icon">🎮</div><div><strong>Joue. Découvre. Comprends.</strong><p>La tech expliquée sans prise de tête.</p></div></div>
+</div>
+<section id="gaming"><div class="wrap"><div class="section-head"><div><div class="eyebrow">À l'écran</div><h2>Univers gaming</h2><p>Les plateformes et les jeux qui font vibrer les joueurs.</p></div></div>
+<div class="grid">
+<article class="card"><div class="icon">🚘</div><span class="tag">JEUX VIDÉO</span><h3>Grand Theft Auto et les mondes ouverts</h3><p>Décryptages, mécaniques de jeu, exploration et questions autour des grandes licences en monde ouvert.</p><a class="textlink" href="#guides">Découvrir les guides →</a></article>
+<article class="card"><div class="icon">🕹️</div><span class="tag">CONSOLES</span><h3>PlayStation, Xbox et Nintendo</h3><p>Comprendre les différences entre consoles, leurs services et les accessoires utiles.</p><a class="textlink" href="#guides">Comparer les plateformes →</a></article>
+<article class="card"><div class="icon">🖥️</div><span class="tag">PC GAMING</span><h3>Bien choisir son PC gamer</h3><p>Processeur, carte graphique, mémoire vive : les composants expliqués clairement.</p><a class="textlink" href="#tech">Explorer la tech →</a></article>
+</div></div></section>
+<section id="tech"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Le matériel</div><h2>Technologie</h2><p>Les bases pour mieux comprendre ton équipement.</p></div></div>
+<div class="grid">
+<article class="card"><div class="icon">⚡</div><span class="tag">COMPOSANTS</span><h3>CPU ou GPU : qui fait quoi ?</h3><p>Le processeur gère les tâches générales, tandis que la carte graphique s'occupe notamment du rendu visuel.</p></article>
+<article class="card"><div class="icon">🧠</div><span class="tag">MÉMOIRE</span><h3>À quoi sert la RAM ?</h3><p>La mémoire vive permet de garder rapidement accessibles les données utilisées par les applications.</p></article>
+<article class="card"><div class="icon">🎧</div><span class="tag">ACCESSOIRES</span><h3>Les accessoires à connaître</h3><p>Casque, souris, clavier et écran : les critères importants avant de faire son choix.</p></article>
+</div></div></section>
+<section id="guides"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Pour progresser</div><h2>Guides pratiques</h2><p>Quelques repères simples pour faire les bons choix.</p></div></div>
+<div class="feature">
+<article class="card"><span class="tag">GUIDE PC</span><h3>Les 4 éléments à regarder dans un PC gaming</h3><p><b>1. Processeur :</b> vérifie sa génération et ses performances.<br><b>2. Carte graphique :</b> compare les performances dans les jeux auxquels tu joues.<br><b>3. RAM :</b> vérifie la capacité et la compatibilité.<br><b>4. Stockage :</b> un SSD aide à accélérer les chargements.</p><div class="tip">Conseil : regarde des tests indépendants et les performances réelles, pas seulement le nom du composant.</div></article>
+<article class="card"><span class="tag">GUIDE ACHAT</span><h3>Avant d'acheter un accessoire</h3><p>Définis ton usage, vérifie la compatibilité avec ton appareil, lis plusieurs avis fiables et compare le prix total avec les frais éventuels.</p><div class="tip">Un produit cher n'est pas forcément le meilleur pour tes besoins.</div></article>
+</div></div></section>
+<section id="apropos"><div class="wrap"><div class="newsletter"><div><div class="eyebrow">Bienvenue dans la zone</div><h2>PixelZone, c'est quoi ?</h2><p>Un projet indépendant consacré au gaming et à la technologie, créé pour rendre l'univers numérique plus accessible.</p></div><a class="btn alt" href="mailto:contact@pixelzone.example">Nous contacter</a></div>
+<p class="notice">PixelZone est un projet éditorial indépendant. Les articles de cette première version sont des contenus de présentation et des guides généraux, pas des actualités en temps réel ni des tests de produits.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 PixelZone — Gaming & Technologie</span><span>Fait avec passion pour les curieux du numérique.</span></div></footer>
+<script>
+const button=document.getElementById('menu'),nav=document.getElementById('nav');
+button.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>

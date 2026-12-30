@@ -1,0 +1,15 @@
+PIXELZONE — site vitrine de départ
+
+Ouvrir index.html dans un navigateur pour voir le site.
+Le site est responsive (mobile et ordinateur) et ne nécessite aucune installation.
+
+Mise en ligne gratuite :
+1. Crée un compte sur un hébergeur statique gratuit comme GitHub Pages ou Netlify.
+2. Dépose le fichier index.html (ou le dossier du site).
+3. Suis les étapes de publication proposées par la plateforme.
+
+À personnaliser avant publication :
+- Remplacer l'adresse contact@pixelzone.example par une adresse de contact réelle.
+- Ajouter des articles originaux, datés et vérifiés.
+- Ajouter les mentions légales et une politique de confidentialité si nécessaire.
+- Ne pas afficher de liens d'affiliation sans adhésion valide et respect des conditions du programme.
