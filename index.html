@@ -3,28 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PixelZone - Gaming & Technologie</title>
+<title>PixelZone - Gaming et Technologie</title>
+<meta name="description" content="PixelZone : actualités gaming, GTA 6, technologie et guides PC.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#10121b;color:white}
 header{background:#191d2b;padding:25px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
 .logo{font-size:27px;font-weight:bold;color:#58e6c1}
 nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
-.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#202b4a,#172d35)}
-.hero h1{font-size:42px;margin-bottom:15px}
+.hero{text-align:center;padding:75px 20px;background:linear-gradient(135deg,#202b4a,#172d35)}
+.hero h1{font-size:42px}
 .hero p{color:#c8d2df;font-size:18px}
 section{padding:45px 8%}
 h2{color:#58e6c1}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
 .card{background:#1b2030;padding:24px;border-radius:14px;border:1px solid #30394c}
-.card h3{margin-top:0}
 .card p{color:#c5ccda;line-height:1.6}
 .tag{color:#58e6c1;font-size:13px;font-weight:bold}
+button,.button{background:#58e6c1;color:#10121b;padding:12px 18px;border:0;border-radius:7px;font-weight:bold;text-decoration:none;display:inline-block;cursor:pointer}
+.article{display:none;background:#1b2030;padding:25px;border-radius:14px;line-height:1.8}
+.article:target{display:block}
+.article h2{margin-top:0}
 footer{text-align:center;padding:30px;background:#191d2b;color:#aaa}
 </style>
 </head>
 <body>
-
 <header>
 <div class="logo">PIXELZONE</div>
 <nav>
@@ -34,19 +37,18 @@ footer{text-align:center;padding:30px;background:#191d2b;color:#aaa}
 <a href="#apropos">À propos</a>
 </nav>
 </header>
-
 <div class="hero">
 <h1>Bienvenue sur PixelZone</h1>
-<p>Gaming, technologie et conseils pour améliorer ton expérience numérique.</p>
+<p>Gaming, technologie et actualités : reste informé de tout ce qui compte.</p>
 </div>
-
 <section id="gaming">
 <h2>🎮 Actualités Gaming</h2>
 <div class="grid">
 <div class="card">
-<span class="tag">GAMING</span>
-<h3>GTA 6 : tout ce qu'il faut savoir</h3>
-<p>Retrouve les dernières informations, actualités et nouveautés autour de GTA 6.</p>
+<span class="tag">ARTICLE GAMING</span>
+<h3>GTA 6 : les nouveautés à connaître</h3>
+<p>Personnages, monde ouvert, gameplay et informations essentielles : découvre notre guide consacré à GTA 6.</p>
+<a class="button" href="#article-gta6">Lire l'article</a>
 </div>
 <div class="card">
 <span class="tag">JEUX VIDÉO</span>
@@ -55,27 +57,41 @@ footer{text-align:center;padding:30px;background:#191d2b;color:#aaa}
 </div>
 </div>
 </section>
-
+<section id="article-gta6" class="article">
+<a href="#gaming">← Retour aux articles</a>
+<h2>GTA 6 : les nouveautés à connaître</h2>
+<p class="tag">GUIDE GAMING - PIXELZONE</p>
+<h3>Un nouvel épisode très attendu</h3>
+<p>Grand Theft Auto VI est le prochain grand épisode de la célèbre série de Rockstar Games. Le jeu se déroule dans l'État fictif de Leonida, inspiré de la Floride, avec notamment la ville de Vice City.</p>
+<h3>Deux personnages principaux</h3>
+<p>L'histoire met en scène Lucia et Jason. Leur aventure repose sur leur relation et leurs activités dans un univers criminel.</p>
+<h3>Un monde ouvert à explorer</h3>
+<p>Le jeu promet un environnement riche avec des villes, des routes, des paysages naturels et de nombreuses activités à découvrir.</p>
+<h3>Pourquoi GTA 6 est-il aussi attendu ?</h3>
+<p>Les joueurs attendent notamment des améliorations graphiques, une expérience immersive et un monde ouvert détaillé.</p>
+<h3>Conclusion</h3>
+<p>GTA 6 représente une sortie majeure pour les amateurs de jeux vidéo. PixelZone continuera de partager les informations confirmées et les nouveautés du jeu.</p>
+<a class="button" href="#gaming">Retour aux articles</a>
+</section>
 <section id="tech">
 <h2>💻 Technologie</h2>
 <div class="grid">
 <div class="card">
 <h3>Bien choisir son PC gaming</h3>
-<p>Processeur, carte graphique et mémoire : découvre les éléments importants avant de choisir un ordinateur.</p>
+<p>Processeur, carte graphique et mémoire : découvre les composants importants.</p>
 </div>
 <div class="card">
 <h3>Les accessoires gaming</h3>
-<p>Casques, claviers et souris : découvre les équipements utiles pour ton setup.</p>
+<p>Casques, claviers et souris : découvre les équipements utiles.</p>
 </div>
 </div>
 </section>
-
 <section id="guides">
 <h2>🚀 Nos guides</h2>
 <div class="grid">
 <div class="card">
 <h3>Améliorer son setup gaming</h3>
-<p>Des conseils pour organiser et améliorer ton espace de jeu.</p>
+<p>Des conseils pour organiser ton espace de jeu.</p>
 </div>
 <div class="card">
 <h3>Comprendre les composants PC</h3>
@@ -83,15 +99,12 @@ footer{text-align:center;padding:30px;background:#191d2b;color:#aaa}
 </div>
 </div>
 </section>
-
 <section id="apropos">
 <h2>À propos de PixelZone</h2>
 <p>PixelZone est un site consacré au gaming et à la technologie. Notre objectif : partager des actualités, des conseils et des guides utiles.</p>
 </section>
-
 <footer>
 <p>© 2027 PixelZone - Gaming & Technologie</p>
 </footer>
-
 </body>
 </html>
