@@ -3,323 +3,502 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="PixelZone : actualités gaming, guides PC, matériel informatique et conseils gaming.">
-<title>PixelZone | Gaming & Technologie</title>
+<title>PixelZone - Actualités Gaming, PC et Technologie</title>
+<meta name="description" content="PixelZone : actualités gaming, guides PC, matériel informatique, conseils et nouveautés jeux vidéo.">
+<meta name="theme-color" content="#080d19">
 <style>
-:root{
---bg:#0b1020;
---panel:#151e33;
---panel2:#1c2942;
---accent:#55e6c1;
---text:#f4f7ff;
---muted:#aab7ca;
+:root {
+  --bg: #080d19;
+  --panel: #111a2b;
+  --panel2: #17243a;
+  --text: #f3f6ff;
+  --muted: #aab6ca;
+  --accent: #16d9c0;
+  --border: #25334b;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.7}
-header{background:#10182b;border-bottom:1px solid #293650;position:sticky;top:0;z-index:10}
-.nav{max-width:1150px;margin:auto;padding:17px 22px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{font-size:27px;font-weight:900;color:var(--accent);letter-spacing:1px}
-nav{display:flex;gap:17px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:var(--accent)}
-.hero{padding:90px 20px;text-align:center;background:radial-gradient(circle at top,#23405b,#111a30 65%,#0b1020)}
-.hero small{color:var(--accent);font-weight:bold;letter-spacing:3px}
-.hero h1{font-size:clamp(35px,6vw,58px);line-height:1.15;margin:18px auto;max-width:850px}
-.hero p{color:var(--muted);max-width:650px;margin:0 auto 28px}
-.button{display:inline-block;background:var(--accent);color:#07121b;padding:12px 21px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
-.container{max-width:1150px;margin:auto;padding:55px 22px}
-.section-title{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px}
-.section-title h2{font-size:28px;margin:0}
-.accent{color:var(--accent)}
-.search{width:100%;max-width:420px;padding:13px 15px;border-radius:8px;border:1px solid #34435d;background:var(--panel);color:white;font-size:15px}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 28px}
-.filter{padding:9px 15px;border:1px solid #34435d;border-radius:20px;background:var(--panel);color:white;cursor:pointer}
-.filter.active,.filter:hover{background:var(--accent);color:#07121b}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}
-.card{background:var(--panel);border:1px solid #293650;border-radius:14px;overflow:hidden;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:var(--accent)}
-.card-content{padding:22px}
-.card .tag{font-size:12px;color:var(--accent);font-weight:bold;text-transform:uppercase;letter-spacing:1px}
-.card h3{font-size:20px;line-height:1.3;margin:10px 0}
-.card p{color:var(--muted);font-size:14px}
-.read{color:var(--accent);font-weight:bold;text-decoration:none}
-.article{display:none;background:var(--panel);border:1px solid #293650;border-radius:14px;padding:clamp(20px,5vw,45px);margin-top:30px}
-.article:target{display:block}
-.article h2{font-size:clamp(26px,4vw,38px);line-height:1.2}
-.article h3{color:var(--accent);margin-top:30px}
-.article p,.article li{color:#d1d9e7}
-.article .back{display:inline-block;color:var(--accent);text-decoration:none;font-weight:bold;margin-bottom:15px}
-.notice{background:var(--panel2);padding:16px;border-left:3px solid var(--accent);border-radius:5px;color:var(--muted);font-size:14px}
-.about{background:var(--panel);border-radius:14px;padding:30px}
-footer{background:#10182b;border-top:1px solid #293650;text-align:center;padding:35px 20px;color:var(--muted)}
-footer a{color:var(--accent);text-decoration:none}
-.hidden{display:none!important}
-@media(max-width:600px){
-.nav{justify-content:center}
-nav{justify-content:center}
-.hero{padding:65px 20px}
-.container{padding:38px 17px}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+a { color: inherit; text-decoration: none; }
+header {
+  background: rgba(8,13,25,.96);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(12px);
+}
+.nav {
+  max-width: 1150px;
+  margin: auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+.logo span { color: var(--accent); }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+nav a {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: bold;
+}
+nav a:hover { color: var(--accent); }
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 0 20px;
+}
+.hero {
+  padding: 85px 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at top, rgba(22,217,192,.18), transparent 60%),
+    linear-gradient(135deg,#101d31,#080d19);
+  border-bottom: 1px solid var(--border);
+}
+.badge {
+  display: inline-block;
+  color: var(--accent);
+  border: 1px solid rgba(22,217,192,.4);
+  padding: 5px 13px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-size: clamp(35px, 7vw, 62px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+.hero h1 span { color: var(--accent); }
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 17px;
+}
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #06131a;
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-weight: bold;
+  margin-top: 25px;
+}
+section { padding: 65px 0; }
+.section-title {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+.section-description {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+.search {
+  width: 100%;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.filter {
+  background: var(--panel);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 9px 15px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.filter.active, .filter:hover {
+  background: var(--accent);
+  color: #06131a;
+  border-color: var(--accent);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  overflow: hidden;
+  transition: .2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+.card img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+  background: var(--panel2);
+}
+.card-content { padding: 20px; }
+.category {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.card h3 { margin: 8px 0; line-height: 1.35; }
+.card p { color: var(--muted); font-size: 14px; }
+.read {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: bold;
+  margin-top: 15px;
+}
+.article {
+  display: none;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 14px;
+  margin-top: 45px;
+}
+.article:target { display: block; }
+.article h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.article h3 {
+  color: var(--accent);
+  margin: 25px 0 8px;
+}
+.article p, .article li { color: var(--muted); }
+.article ul { padding-left: 22px; }
+.article .back {
+  display: inline-block;
+  color: var(--accent);
+  margin-top: 25px;
+  font-weight: bold;
+}
+.info {
+  background: var(--panel2);
+  padding: 15px;
+  border-left: 3px solid var(--accent);
+  border-radius: 7px;
+  margin-top: 20px;
+  color: var(--muted);
+}
+.about-box {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 30px;
+  border-radius: 13px;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 20px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+footer a { color: var(--accent); }
+@media(max-width:850px) {
+  .grid { grid-template-columns: repeat(2,1fr); }
+}
+@media(max-width:600px) {
+  .nav { flex-direction: column; }
+  nav { justify-content: center; gap: 12px; }
+  .grid { grid-template-columns: 1fr; }
+  .hero { padding: 60px 20px; }
+  .article { padding: 20px; }
 }
 </style>
 </head>
 <body>
 <header>
-<div class="nav">
-<div class="logo">PIXELZONE.</div>
-<nav>
-<a href="#accueil">Accueil</a>
-<a href="#articles">Articles</a>
-<a href="#gaming">Gaming</a>
-<a href="#technologie">Technologie</a>
-<a href="#apropos">À propos</a>
-</nav>
-</div>
+  <div class="nav">
+    <a class="logo" href="#accueil">PIXEL<span>ZONE</span></a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#articles">Articles</a>
+      <a href="#gaming">Gaming</a>
+      <a href="#technologie">Technologie</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+  </div>
 </header>
-<main id="accueil">
-<section class="hero">
-<small>GAMING • TECHNOLOGIE • GUIDES</small>
-<h1>Entre dans l'univers <span class="accent">PixelZone</span></h1>
-<p>Actualités gaming, guides informatiques et conseils pour mieux choisir ton matériel. Tout ce qu'il faut savoir pour vivre ta passion.</p>
-<a href="#articles" class="button">Découvrir les articles</a>
-</section>
-<section class="container" id="articles">
-<div class="section-title">
-<h2>Nos derniers <span class="accent">articles</span></h2>
+<main>
+<div class="hero" id="accueil">
+  <span class="badge">GAMING • PC • TECHNOLOGIE</span>
+  <h1>Bienvenue sur <span>PixelZone</span></h1>
+  <p>Ton univers dédié aux jeux vidéo, au matériel informatique et aux nouvelles technologies. Découvre des guides, des conseils et des actualités.</p>
+  <a class="button" href="#articles">Découvrir les articles</a>
 </div>
-<input class="search" id="search" type="search" placeholder="Rechercher un article...">
-<div class="filters">
-<button class="filter active" data-filter="all">Tout</button>
-<button class="filter" data-filter="gaming">Gaming</button>
-<button class="filter" data-filter="pc">PC & Matériel</button>
-<button class="filter" data-filter="guides">Guides</button>
-</div>
-<div class="grid" id="articleGrid">
-<div class="card" data-category="gaming">
-<div class="card-content">
-<span class="tag">Gaming</span>
-<h3>GTA 6 : les nouveautés à connaître</h3>
-<p>Personnages, monde ouvert et univers : découvre ce que l'on sait du prochain grand jeu de Rockstar Games.</p>
-<a class="read" href="#gta6">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="pc">
-<div class="card-content">
-<span class="tag">PC & Matériel</span>
-<h3>Quel PC gaming choisir en 2027 ?</h3>
-<p>Processeur, carte graphique et mémoire : les critères essentiels avant d'acheter un PC.</p>
-<a class="read" href="#pcgaming">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="pc">
-<div class="card-content">
-<span class="tag">PC & Matériel</span>
-<h3>Comment choisir sa souris gaming ?</h3>
-<p>Les critères à regarder pour trouver une souris adaptée à ses jeux.</p>
-<a class="read" href="#souris">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="pc">
-<div class="card-content">
-<span class="tag">PC & Matériel</span>
-<h3>Comment choisir son clavier gaming ?</h3>
-<p>Mécanique, membrane, format et fonctionnalités : on t'explique les différences.</p>
-<a class="read" href="#clavier">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="pc">
-<div class="card-content">
-<span class="tag">PC & Matériel</span>
-<h3>Quel casque gaming choisir ?</h3>
-<p>Confort, microphone, qualité sonore et compatibilité : les points importants.</p>
-<a class="read" href="#casque">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="pc">
-<div class="card-content">
-<span class="tag">PC & Matériel</span>
-<h3>RTX 3060 : est-elle encore intéressante ?</h3>
-<p>Découvre les caractéristiques et les usages de cette carte graphique NVIDIA.</p>
-<a class="read" href="#rtx3060">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="guides">
-<div class="card-content">
-<span class="tag">Guides</span>
-<h3>Comment améliorer les performances de son PC ?</h3>
-<p>Quelques conseils pour entretenir son ordinateur et optimiser son utilisation.</p>
-<a class="read" href="#performances">Lire l'article →</a>
-</div>
-</div>
-<div class="card" data-category="gaming">
-<div class="card-content">
-<span class="tag">Gaming</span>
-<h3>Les jeux PC à surveiller en 2027</h3>
-<p>Les sorties et annonces de jeux à suivre cette année.</p>
-<a class="read" href="#jeux2027">Lire l'article →</a>
-</div>
-</div>
-</div>
+<section id="articles">
+<div class="container">
+  <h2 class="section-title">Nos derniers articles</h2>
+  <p class="section-description">Retrouve tous nos guides et dossiers.</p>
+  <input class="search" id="search" type="search" placeholder="Rechercher un article..." aria-label="Rechercher un article">
+  <div class="filters">
+    <button class="filter active" data-category="all">Tout</button>
+    <button class="filter" data-category="gaming">Gaming</button>
+    <button class="filter" data-category="pc">PC & Matériel</button>
+    <button class="filter" data-category="guide">Guides</button>
+  </div>
+  <div class="grid" id="grid">
+    <article class="card" data-category="gaming">
+      <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=900&q=80" alt="Ambiance de jeu vidéo">
+      <div class="card-content">
+        <span class="category">Gaming</span>
+        <h3>GTA 6 : les nouveautés à connaître</h3>
+        <p>Personnages, monde ouvert et informations connues sur le prochain grand jeu de Rockstar.</p>
+        <a class="read" href="#gta6">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="pc">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80" alt="Ordinateur de bureau">
+      <div class="card-content">
+        <span class="category">PC & Matériel</span>
+        <h3>Quel PC gaming choisir en 2027 ?</h3>
+        <p>Les composants à comprendre avant de choisir un ordinateur pour jouer.</p>
+        <a class="read" href="#pcgaming">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="guide">
+      <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80" alt="Souris informatique">
+      <div class="card-content">
+        <span class="category">Guides</span>
+        <h3>Comment choisir sa souris gaming ?</h3>
+        <p>Comprendre le capteur, la forme, le poids et les boutons.</p>
+        <a class="read" href="#souris">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="guide">
+      <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80" alt="Clavier d'ordinateur">
+      <div class="card-content">
+        <span class="category">Guides</span>
+        <h3>Comment choisir son clavier gaming ?</h3>
+        <p>Mécanique, membrane, format et confort : les points importants.</p>
+        <a class="read" href="#clavier">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="guide">
+      <img src="https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=900&q=80" alt="Casque audio">
+      <div class="card-content">
+        <span class="category">Guides</span>
+        <h3>Quel casque gaming choisir ?</h3>
+        <p>Les critères pour profiter d'un son clair et d'un bon confort.</p>
+        <a class="read" href="#casque">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="pc">
+      <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=900&q=80" alt="Composants informatiques">
+      <div class="card-content">
+        <span class="category">PC & Matériel</span>
+        <h3>RTX 3060 : est-elle encore intéressante ?</h3>
+        <p>Comprendre les capacités et les limites de cette carte graphique.</p>
+        <a class="read" href="#rtx3060">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="guide">
+      <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=900&q=80" alt="Intérieur d'un PC">
+      <div class="card-content">
+        <span class="category">Guides</span>
+        <h3>Comment améliorer les performances de son PC ?</h3>
+        <p>Des conseils simples pour entretenir et optimiser son ordinateur.</p>
+        <a class="read" href="#performances">Lire l'article →</a>
+      </div>
+    </article>
+    <article class="card" data-category="gaming">
+      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="Équipement de jeu vidéo">
+      <div class="card-content">
+        <span class="category">Gaming</span>
+        <h3>Les jeux PC à surveiller en 2027</h3>
+        <p>Les sorties annoncées et les jeux à suivre pendant l'année.</p>
+        <a class="read" href="#jeux2027">Lire l'article →</a>
+      </div>
+    </article>
+  </div>
+  <p id="no-result" style="display:none;color:var(--muted);margin-top:20px;">Aucun article trouvé.</p>
 <!-- ARTICLES COMPLETS -->
-<article class="article" id="gta6">
-<a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">GAMING</span>
+<div class="article" id="gta6">
 <h2>GTA 6 : les nouveautés à connaître</h2>
-<p>Grand Theft Auto VI est le prochain épisode majeur de la série développée par Rockstar Games. Il transporte les joueurs dans l'État fictif de Leonida, inspiré de la Floride.</p>
-<h3>Deux personnages principaux</h3>
-<p>L'histoire met en scène Lucia et Jason, deux personnages dont l'aventure est au cœur du scénario.</p>
+<p>Grand Theft Auto VI est un jeu d'action-aventure développé par Rockstar Games. Il se déroule dans l'État fictif de Leonida, inspiré de la Floride.</p>
 <h3>Un monde ouvert</h3>
-<p>Vice City est de retour dans une version moderne. Le jeu présente également différents environnements, des zones urbaines aux paysages naturels.</p>
-<h3>Pourquoi est-il autant attendu ?</h3>
-<p>Les joueurs attendent notamment un univers détaillé, une histoire prenante et des améliorations techniques importantes.</p>
-<div class="notice">Les dates, fonctionnalités et informations de sortie peuvent évoluer. Vérifie les annonces officielles de Rockstar Games pour les dernières nouvelles.</div>
-</article>
-<article class="article" id="pcgaming">
+<p>Le jeu propose un environnement comprenant notamment Vice City. L'exploration, les déplacements et les activités du monde ouvert occupent une place importante.</p>
+<h3>Deux personnages principaux</h3>
+<p>L'histoire met en scène Lucia et Jason, deux personnages dont le parcours est au cœur de l'aventure.</p>
+<h3>Ce qu'il faut retenir</h3>
+<ul><li>Un univers inspiré de la Floride.</li><li>Une aventure centrée sur Lucia et Jason.</li><li>Un monde ouvert développé par Rockstar Games.</li></ul>
+<div class="info">Conseil : vérifie les annonces officielles de Rockstar Games pour les dates, plateformes et nouveautés, car ces informations peuvent évoluer.</div>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">PC & MATÉRIEL</span>
+</div>
+<div class="article" id="pcgaming">
 <h2>Quel PC gaming choisir en 2027 ?</h2>
-<p>Choisir un PC gaming peut sembler compliqué. Pourtant, quelques composants sont particulièrement importants pour obtenir une expérience adaptée à ses jeux.</p>
-<h3>1. La carte graphique</h3>
-<p>La carte graphique est essentielle pour afficher les jeux. Compare les performances dans les jeux auxquels tu souhaites jouer et regarde la quantité de mémoire vidéo disponible.</p>
-<h3>2. Le processeur</h3>
-<p>Le processeur gère de nombreuses opérations. Il faut choisir un modèle suffisamment performant et compatible avec la carte mère.</p>
-<h3>3. La mémoire vive</h3>
-<p>La RAM contribue au bon fonctionnement du système et des applications. La quantité nécessaire dépend des jeux et des logiciels utilisés.</p>
-<h3>4. Le stockage</h3>
-<p>Un SSD permet généralement de démarrer le système et de charger les jeux plus rapidement qu'un disque dur classique.</p>
-<h3>5. L'écran</h3>
-<p>La résolution et la fréquence de rafraîchissement doivent correspondre aux capacités du PC.</p>
-<h3>Notre conseil</h3>
-<p>Avant d'acheter, compare plusieurs configurations complètes, vérifie les tests indépendants et prends en compte le prix de l'écran et des périphériques.</p>
-</article>
-<article class="article" id="souris">
+<p>Un PC gaming doit être adapté aux jeux auxquels tu souhaites jouer, à ton écran et à ton budget. Il n'existe pas une configuration parfaite pour tout le monde.</p>
+<h3>Le processeur</h3>
+<p>Le processeur, ou CPU, exécute les instructions et participe aux performances générales. Il faut choisir un modèle adapté à la carte graphique.</p>
+<h3>La carte graphique</h3>
+<p>La carte graphique, ou GPU, gère principalement l'affichage des jeux. C'est un élément important pour jouer avec une bonne qualité visuelle.</p>
+<h3>La mémoire et le stockage</h3>
+<ul><li>La RAM aide à gérer plusieurs tâches.</li><li>Un SSD réduit les temps de chargement.</li><li>La capacité de stockage dépend du nombre de jeux installés.</li></ul>
+<h3>Avant d'acheter</h3>
+<p>Compare les performances réelles, la consommation, le refroidissement, la garantie et le prix total de la configuration.</p>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">PC & MATÉRIEL</span>
+</div>
+<div class="article" id="souris">
 <h2>Comment choisir sa souris gaming ?</h2>
-<p>Une souris adaptée peut rendre les mouvements plus confortables et précis pendant les sessions de jeu.</p>
-<h3>Le poids</h3>
-<p>Certains joueurs préfèrent les souris légères, tandis que d'autres apprécient un modèle plus lourd. Le confort reste essentiel.</p>
-<h3>La forme</h3>
-<p>La taille et la forme doivent correspondre à ta main et à ta manière de tenir la souris.</p>
-<h3>La connexion</h3>
+<p>Une souris adaptée peut améliorer le confort et la précision pendant les sessions de jeu.</p>
+<h3>La forme et la prise en main</h3>
+<p>La souris doit être confortable dans ta main. Certaines sont conçues pour une prise en paume, d'autres pour une prise en griffe ou du bout des doigts.</p>
+<h3>Le capteur</h3>
+<p>Le capteur mesure les mouvements. La sensibilité est souvent exprimée en DPI. Une valeur élevée n'est pas automatiquement meilleure : le réglage doit rester confortable.</p>
+<h3>Filaire ou sans fil ?</h3>
 <p>Les modèles filaires sont simples à utiliser. Les modèles sans fil récents peuvent également offrir une très bonne réactivité.</p>
-<h3>Les boutons</h3>
-<p>Des boutons supplémentaires peuvent être pratiques pour certains jeux, mais ils ne sont pas indispensables à tout le monde.</p>
-</article>
-<article class="article" id="clavier">
+<h3>Les critères à comparer</h3>
+<ul><li>Le confort.</li><li>Le poids.</li><li>La qualité du capteur.</li><li>La solidité des boutons.</li><li>L'autonomie pour les modèles sans fil.</li></ul>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">PC & MATÉRIEL</span>
+</div>
+<div class="article" id="clavier">
 <h2>Comment choisir son clavier gaming ?</h2>
-<p>Le clavier est un élément important d'un setup informatique. Voici les critères à comparer.</p>
-<h3>Mécanique ou membrane ?</h3>
-<p>Les claviers mécaniques utilisent des interrupteurs individuels. Les claviers à membrane reposent sur une autre technologie et sont souvent plus simples.</p>
-<h3>Le format</h3>
-<p>Un clavier complet possède un pavé numérique. Les formats compacts prennent moins de place sur le bureau.</p>
-<h3>Le confort</h3>
-<p>Regarde la disposition des touches, la hauteur du clavier et la possibilité de régler l'éclairage.</p>
-</article>
-<article class="article" id="casque">
+<p>Le clavier est un élément essentiel d'un setup informatique. Le choix dépend du confort, du bruit et de l'utilisation.</p>
+<h3>Mécanique ou membrane</h3>
+<p>Un clavier mécanique utilise des interrupteurs individuels sous les touches. Un clavier à membrane utilise une couche souple. Les sensations et le bruit sont différents.</p>
+<h3>Les formats</h3>
+<p>Un clavier complet possède un pavé numérique. Les formats plus compacts libèrent de la place sur le bureau.</p>
+<h3>Les fonctions utiles</h3>
+<ul><li>Touches programmables.</li><li>Rétroéclairage réglable.</li><li>Anti-ghosting.</li><li>Disposition adaptée à tes habitudes.</li></ul>
+<p>Avant de choisir, pense à essayer la sensation des touches si tu en as la possibilité.</p>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">PC & MATÉRIEL</span>
+</div>
+<div class="article" id="casque">
 <h2>Quel casque gaming choisir ?</h2>
-<p>Un casque gaming permet d'entendre les sons du jeu et de communiquer avec ses coéquipiers.</p>
-<h3>La qualité sonore</h3>
-<p>Compare les tests audio et vérifie que le rendu correspond à tes attentes.</p>
-<h3>Le microphone</h3>
-<p>Un microphone clair facilite les discussions en ligne.</p>
+<p>Un bon casque permet d'entendre clairement le jeu et de communiquer avec ses coéquipiers.</p>
 <h3>Le confort</h3>
-<p>Le poids, les coussinets et le réglage de l'arceau comptent beaucoup lors des longues sessions.</p>
-<h3>La compatibilité</h3>
-<p>Vérifie que le casque fonctionne avec ton PC ou ta console avant de l'acheter.</p>
-</article>
-<article class="article" id="rtx3060">
+<p>Regarde le poids, les coussinets et le réglage de l'arceau. Le confort est particulièrement important lors d'une utilisation prolongée.</p>
+<h3>La qualité audio</h3>
+<p>Compare la clarté des voix, les basses et la précision du son. Le son surround virtuel n'est pas indispensable pour tout le monde.</p>
+<h3>Le microphone</h3>
+<p>Un microphone clair facilite les conversations. Vérifie aussi s'il est amovible ou réglable.</p>
+<h3>Les connexions</h3>
+<ul><li>USB : connexion numérique.</li><li>Jack : compatibilité avec de nombreux appareils.</li><li>Sans fil : liberté de mouvement, mais attention à l'autonomie.</li></ul>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">PC & MATÉRIEL</span>
+</div>
+<div class="article" id="rtx3060">
 <h2>RTX 3060 : est-elle encore intéressante ?</h2>
-<p>La NVIDIA GeForce RTX 3060 est une carte graphique de la génération RTX 30. Elle existe notamment en version 12 Go de mémoire vidéo.</p>
-<h3>Ses caractéristiques</h3>
-<p>Elle prend en charge les technologies NVIDIA comme le ray tracing et le DLSS dans les jeux compatibles.</p>
-<h3>Pour quels usages ?</h3>
-<p>Elle peut convenir à de nombreux jeux en 1080p, selon les réglages graphiques et les exigences du jeu.</p>
-<h3>Avant de l'acheter</h3>
-<p>Compare son prix avec celui des cartes graphiques plus récentes. Consulte des tests réalisés sur les jeux qui t'intéressent.</p>
-</article>
-<article class="article" id="performances">
+<p>La GeForce RTX 3060 est une carte graphique de NVIDIA basée sur l'architecture Ampere. Elle existe notamment en version 12 Go et 8 Go.</p>
+<h3>Ses points forts</h3>
+<ul><li>Prise en charge du ray tracing.</li><li>Technologies NVIDIA comme DLSS dans les jeux compatibles.</li><li>12 Go de mémoire vidéo sur la version correspondante.</li></ul>
+<h3>Ses limites</h3>
+<p>Les performances varient selon les jeux, la résolution et les réglages. Les jeux récents les plus exigeants peuvent demander des compromis graphiques.</p>
+<h3>Faut-il la choisir ?</h3>
+<p>Pour évaluer son intérêt, compare les résultats dans les jeux auxquels tu joues, le prix proposé, la consommation et les alternatives disponibles.</p>
+<div class="info">Attention : les versions 8 Go et 12 Go ne sont pas identiques. Vérifie bien le modèle exact avant de comparer.</div>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">GUIDES</span>
+</div>
+<div class="article" id="performances">
 <h2>Comment améliorer les performances de son PC ?</h2>
-<p>Un ordinateur bien entretenu peut fonctionner plus régulièrement. Voici quelques habitudes utiles.</p>
-<h3>Mettre à jour ses logiciels</h3>
-<p>Installe les mises à jour de Windows et les pilotes provenant des sites officiels des fabricants.</p>
-<h3>Libérer de l'espace</h3>
-<p>Désinstalle les applications inutilisées et conserve suffisamment d'espace libre sur ton disque.</p>
+<p>Un ordinateur bien entretenu peut fonctionner plus régulièrement. Quelques habitudes simples permettent de limiter les problèmes.</p>
+<h3>Mettre à jour son système</h3>
+<p>Installe les mises à jour de sécurité et les pilotes provenant des sites officiels des fabricants.</p>
+<h3>Gérer les applications</h3>
+<p>Ferme les programmes inutilisés et vérifie les applications qui se lancent automatiquement avec Windows.</p>
 <h3>Surveiller les températures</h3>
-<p>Vérifie que les ventilateurs fonctionnent correctement et que les entrées d'air ne sont pas obstruées.</p>
-<h3>Fermer les applications inutiles</h3>
-<p>Les logiciels ouverts en arrière-plan peuvent utiliser des ressources système.</p>
-</article>
-<article class="article" id="jeux2027">
+<p>Un refroidissement insuffisant peut réduire les performances. Vérifie que les aérations ne sont pas obstruées et que les ventilateurs fonctionnent correctement.</p>
+<h3>Entretenir son stockage</h3>
+<p>Garde suffisamment d'espace libre sur ton SSD et désinstalle les logiciels dont tu ne te sers plus.</p>
 <a class="back" href="#articles">← Retour aux articles</a>
-<span class="tag">GAMING</span>
+</div>
+<div class="article" id="jeux2027">
 <h2>Les jeux PC à surveiller en 2027</h2>
-<p>Chaque année apporte son lot de nouveaux jeux et d'annonces. Pour choisir les prochaines sorties à suivre, consulte les calendriers officiels des éditeurs.</p>
-<h3>Comment suivre les sorties ?</h3>
-<p>Consulte les pages officielles des studios, les plateformes de jeux et les annonces lors des événements gaming.</p>
-<h3>Avant de précommander</h3>
-<p>Prends le temps de regarder les premières présentations, les configurations PC requises et les tests disponibles après la sortie.</p>
-<div class="notice">Cette sélection est un guide de veille et non une liste exhaustive de sorties confirmées.</div>
-</article>
-</section>
-<section class="container" id="gaming">
-<div class="about">
-<h2>🎮 Le gaming sur <span class="accent">PixelZone</span></h2>
-<p>Retrouve des articles consacrés aux jeux vidéo, aux nouveautés et aux univers qui font l'actualité.</p>
-<a class="button" href="#articles">Voir les articles</a>
+<p>Chaque année apporte de nouveaux jeux et des annonces très attendues. Pour suivre les sorties de 2027, il faut distinguer les dates confirmées des simples rumeurs.</p>
+<h3>Où suivre les annonces ?</h3>
+<p>Consulte les pages officielles des studios et les boutiques de jeux pour vérifier les dates, les configurations nécessaires et les plateformes annoncées.</p>
+<h3>Avant de télécharger un jeu</h3>
+<ul><li>Vérifie la configuration minimale.</li><li>Compare avec ton matériel.</li><li>Regarde l'espace de stockage nécessaire.</li><li>Consulte les informations officielles sur la sortie.</li></ul>
+<div class="info">Cette sélection est à actualiser au fil des annonces officielles de 2027.</div>
+<a class="back" href="#articles">← Retour aux articles</a>
+</div>
 </div>
 </section>
-<section class="container" id="technologie">
-<div class="about">
-<h2>💻 La technologie simplement</h2>
-<p>Découvre les composants PC, les accessoires informatiques et les conseils pour mieux comprendre ton matériel.</p>
-<a class="button" href="#articles">Découvrir les guides</a>
+<section id="gaming">
+<div class="container">
+<h2 class="section-title">Univers Gaming</h2>
+<p class="section-description">Découvre des dossiers consacrés aux jeux vidéo, aux nouveautés et aux expériences gaming.</p>
 </div>
 </section>
-<section class="container" id="apropos">
-<div class="about">
-<h2>À propos de PixelZone</h2>
-<p>PixelZone est un site indépendant consacré au gaming et à la technologie. Notre objectif est de rendre les informations informatiques accessibles avec des articles simples et pratiques.</p>
-<p>Les recommandations doivent être vérifiées et actualisées. Les éventuels liens commerciaux seront clairement signalés.</p>
+<section id="technologie">
+<div class="container">
+<h2 class="section-title">Technologie & PC</h2>
+<p class="section-description">Comprendre les composants, choisir son matériel et apprendre à mieux utiliser son ordinateur.</p>
+</div>
+</section>
+<section id="apropos">
+<div class="container">
+<h2 class="section-title">À propos de PixelZone</h2>
+<div class="about-box">
+<p>PixelZone est un site consacré à l'univers du gaming et de la technologie. Notre objectif est de rendre les informations informatiques accessibles à tous grâce à des guides simples, des explications et des dossiers pratiques.</p>
+<p style="margin-top:12px;color:var(--muted)">Les informations et les guides sont régulièrement susceptibles d'être mis à jour. Vérifie toujours les caractéristiques et annonces auprès des fabricants et éditeurs concernés.</p>
+</div>
 </div>
 </section>
 </main>
 <footer>
-<div class="logo">PIXELZONE.</div>
-<p>Gaming • Technologie • Guides</p>
-<p>© 2027 PixelZone. Tous droits réservés.</p>
-<p>Site indépendant. Certains contenus peuvent évoluer avec le temps.</p>
+<p>© <span id="year"></span> PixelZone — Gaming, PC & Technologie</p>
+<p style="margin-top:8px">Site indépendant, non affilié aux marques et éditeurs cités.</p>
 </footer>
 <script>
-const search=document.getElementById('search');
-const cards=[...document.querySelectorAll('.card')];
-const filters=[...document.querySelectorAll('.filter')];
-let currentFilter='all';
-function updateCards(){
-const term=search.value.toLowerCase();
-cards.forEach(card=>{
-const categoryMatch=currentFilter==='all'||card.dataset.category===currentFilter;
-const textMatch=card.innerText.toLowerCase().includes(term);
-card.classList.toggle('hidden',!(categoryMatch&&textMatch));
-});
+const search = document.getElementById("search");
+const cards = [...document.querySelectorAll(".card")];
+const filters = [...document.querySelectorAll(".filter")];
+const noResult = document.getElementById("no-result");
+let category = "all";
+function updateCards() {
+  const query = search.value.toLowerCase().trim();
+  let visible = 0;
+  cards.forEach(card => {
+    const matchesText = card.innerText.toLowerCase().includes(query);
+    const matchesCategory = category === "all" || card.dataset.category === category;
+    const show = matchesText && matchesCategory;
+    card.style.display = show ? "" : "none";
+    if (show) visible++;
+  });
+  noResult.style.display = visible ? "none" : "block";
 }
-search.addEventListener('input',updateCards);
-filters.forEach(button=>{
-button.addEventListener('click',()=>{
-filters.forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-currentFilter=button.dataset.filter;
-updateCards();
+search.addEventListener("input", updateCards);
+filters.forEach(button => {
+  button.addEventListener("click", () => {
+    filters.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    category = button.dataset.category;
+    updateCards();
+  });
 });
-});
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 </body>
 </html>
