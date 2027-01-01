@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PixelZone : conseils gaming, composants PC, astuces, comparatifs et bonnes adresses pour acheter son matériel au bon prix.">
+  <meta name="theme-color" content="#0b1224">
+  <title>PixelZone — Gaming, PC et bons plans</title>
+  <style>
+    :root{--bg:#08111f;--panel:#111e32;--panel2:#172740;--text:#eef5ff;--muted:#a9bad0;--accent:#39d6c3;--accent2:#70a7ff;--line:#263953;--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:linear-gradient(180deg,#0b1830 0,#08111f 480px);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit} .wrap{width:min(var(--max),92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#08111fee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:1.55rem;font-weight:900;letter-spacing:-1px;text-decoration:none}.logo span{color:var(--accent)}
+    nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-weight:650;font-size:.94rem}nav a:hover{color:var(--accent)}
+    .hero{padding:76px 0 58px}.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:1.6px;font-size:.78rem}
+    h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.04;letter-spacing:-2px;margin:12px 0 18px}
+    h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:1.12rem;max-width:680px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 18px;border-radius:12px;background:var(--accent);color:#06201e;text-decoration:none;font-weight:850}.btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
+    .hero-card{background:linear-gradient(145deg,#193552,#102039);border:1px solid #31516b;border-radius:24px;padding:26px;box-shadow:0 20px 60px #0005}
+    .hero-card .big{font-size:3.2rem}.hero-card h2{margin:4px 0 8px}.hero-card p{color:var(--muted);margin:0}
+    section{padding:34px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:20px}
+    h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;margin:0 0 8px}h3{margin:0 0 8px}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:21px;transition:.2s}
+    .card:hover{transform:translateY(-3px);border-color:#47718c}.icon{font-size:1.8rem}.card p{color:var(--muted);margin:8px 0 0}
+    .card a.more{display:inline-block;margin-top:14px;color:var(--accent);font-weight:800;text-decoration:none}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.toolbar input{flex:1;min-width:220px;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit}
+    .chip{padding:9px 14px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:999px;cursor:pointer;font-weight:700}.chip.active,.chip:hover{background:var(--accent);color:#06201e;border-color:var(--accent)}
+    .article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.tag{display:inline-block;color:var(--accent);font-size:.76rem;font-weight:850;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}.article p{color:var(--muted)}.article a{color:var(--accent);font-weight:800;text-decoration:none}
+    .shop-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.shop{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px}.shop p{color:var(--muted);margin:6px 0 12px}.shop a{color:var(--accent);font-weight:800;text-decoration:none}
+    .notice{border-left:4px solid var(--accent);background:#10263a;padding:16px 18px;border-radius:0 12px 12px 0;color:#d7e6f5;margin:18px 0}
+    .article-body{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:16px 0}.article-body h3{margin-top:20px}.article-body ul{color:var(--muted);padding-left:22px}
+    footer{margin-top:50px;border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted)}footer a{color:var(--accent)}
+    .small{font-size:.88rem}.hidden{display:none}
+    @media(max-width:800px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:10px}.nav{padding:12px 0;align-items:flex-start;flex-direction:column}}
+    @media(max-width:560px){.grid,.article-grid,.shop-grid{grid-template-columns:1fr}.hero{padding:52px 0 35px}.section-head{display:block}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#accueil">PIXEL<span>ZONE</span></a>
+  <nav aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a><a href="#categories">Catégories</a><a href="#articles">Articles</a><a href="#bons-plans">Bons plans</a><a href="#apropos">À propos</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero wrap" id="accueil"><div class="hero-grid">
+  <div><div class="eyebrow">Le guide gaming & matériel PC</div>
+    <h1>Joue mieux.<br><span>Choisis mieux.</span></h1>
+    <p class="lead">Conseils gaming, composants PC, accessoires, tutoriels et bonnes adresses pour construire un setup adapté à tes besoins et à ton budget.</p>
+    <div class="actions"><a class="btn" href="#articles">Découvrir les articles</a><a class="btn secondary" href="#bons-plans">Comparer les boutiques</a></div>
+  </div>
+  <aside class="hero-card"><div class="big">🎮</div><h2>Le bon matériel, au bon prix</h2><p>Nos guides t'aident à comprendre les caractéristiques, comparer les offres et éviter les achats précipités.</p></aside>
+</div></section>
+
+<section class="wrap" id="categories"><div class="section-head"><div><div class="eyebrow">Explorer</div><h2>Les catégories PixelZone</h2><p class="muted">Retrouve rapidement les conseils qui t'intéressent.</p></div></div>
+  <div class="grid">
+    <div class="card"><div class="icon">🎮</div><h3>Gaming</h3><p>Jeux, réglages, performances et actualités à vérifier.</p><a class="more" href="#gaming">Voir les conseils →</a></div>
+    <div class="card"><div class="icon">🖥️</div><h3>Composants PC</h3><p>Cartes graphiques, processeurs, RAM, SSD et compatibilité.</p><a class="more" href="#composants">Voir les conseils →</a></div>
+    <div class="card"><div class="icon">🛒</div><h3>Bons plans</h3><p>Comparateurs, boutiques, promotions et vérifications utiles.</p><a class="more" href="#bons-plans">Comparer les offres →</a></div>
+    <div class="card"><div class="icon">🖱️</div><h3>Accessoires & setup</h3><p>Souris, claviers, casques, écrans et organisation du bureau.</p><a class="more" href="#accessoires">Voir les conseils →</a></div>
+    <div class="card"><div class="icon">💡</div><h3>Astuces & tutoriels</h3><p>Entretien, réglages, pilotes et dépannage simple.</p><a class="more" href="#astuces">Voir les conseils →</a></div>
+    <div class="card"><div class="icon">📚</div><h3>Guides d'achat</h3><p>Comprendre avant de choisir, selon ses usages et son budget.</p><a class="more" href="#guides">Voir les guides →</a></div>
+  </div>
+</section>
+
+<section class="wrap" id="articles"><div class="section-head"><div><div class="eyebrow">À lire</div><h2>Guides et articles</h2><p class="muted">Utilise la recherche ou les filtres pour trouver un sujet.</p></div></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="Rechercher un article…" aria-label="Rechercher un article"><button class="chip active" data-filter="Tous">Tout</button><button class="chip" data-filter="Gaming">Gaming</button><button class="chip" data-filter="PC">PC & matériel</button><button class="chip" data-filter="Accessoires">Accessoires</button><button class="chip" data-filter="Guides">Guides</button></div>
+  <div class="article-grid" id="articleGrid">
+    <article class="article" data-category="Gaming"><span class="tag">Gaming</span><h3>Comment améliorer les FPS de ses jeux PC ?</h3><p>Les réglages à vérifier avant de changer de matériel : résolution, options graphiques, pilotes et applications en arrière-plan.</p><a href="#fps">Lire le guide →</a></article>
+    <article class="article" data-category="PC"><span class="tag">PC & matériel</span><h3>Carte graphique : comment bien la choisir ?</h3><p>Comprendre la mémoire vidéo, les performances, la consommation et l'adéquation avec son écran.</p><a href="#gpu">Lire le guide →</a></article>
+    <article class="article" data-category="PC"><span class="tag">PC & matériel</span><h3>Processeur : AMD ou Intel, que comparer ?</h3><p>Les critères importants pour choisir un processeur adapté aux jeux et aux tâches quotidiennes.</p><a href="#cpu">Lire le guide →</a></article>
+    <article class="article" data-category="PC"><span class="tag">PC & matériel</span><h3>Quelle quantité de RAM pour jouer ?</h3><p>À quoi sert la mémoire vive et quels points contrôler avant d'ajouter des barrettes.</p><a href="#ram">Lire le guide →</a></article>
+    <article class="article" data-category="Accessoires"><span class="tag">Accessoires</span><h3>Comment choisir une souris gaming ?</h3><p>Forme, prise en main, poids, capteur, boutons et connexion : les critères à connaître.</p><a href="#souris">Lire le guide →</a></article>
+    <article class="article" data-category="Accessoires"><span class="tag">Accessoires</span><h3>Clavier, casque et tapis : que regarder ?</h3><p>Les caractéristiques utiles et les accessoires qui améliorent le confort du setup.</p><a href="#peripheriques">Lire le guide →</a></article>
+    <article class="article" data-category="Guides"><span class="tag">Guides</span><h3>Comment comparer les prix d'un composant ?</h3><p>Comparer la référence exacte, les frais de port, le vendeur, la garantie et les retours.</p><a href="#comparaison">Lire le guide →</a></article>
+    <article class="article" data-category="Guides"><span class="tag">Guides</span><h3>Monter un PC : vérifier la compatibilité</h3><p>Les contrôles essentiels entre processeur, carte mère, RAM, boîtier et alimentation.</p><a href="#compatibilite">Lire le guide →</a></article>
+  </div>
+</section>
+
+<section class="wrap" id="bons-plans"><div class="eyebrow">Acheter plus malin</div><h2>Comparateurs et boutiques à connaître</h2>
+  <p class="muted">Aucun marchand n'est systématiquement le moins cher. Compare toujours le prix final et vérifie qui vend réellement le produit.</p>
+  <div class="notice"><strong>Notre méthode :</strong> commence par comparer la référence exacte sur un comparateur, puis ouvre l'offre chez le marchand. Vérifie le prix avec livraison, le stock, le vendeur, la garantie et les conditions de retour.</div>
+  <div class="shop-grid">
+    <div class="shop"><h3>🔎 LaBonneConfig</h3><p>Comparateur spécialisé PC : composants et périphériques, avec offres de plusieurs marchands. Pratique pour repérer les écarts de prix.</p><a href="https://labonneconfig.fr/" target="_blank" rel="noopener noreferrer">Visiter LaBonneConfig →</a></div>
+    <div class="shop"><h3>🧩 TopAchat</h3><p>Spécialiste des composants et PC, avec configurateur pour vérifier une configuration. Compare ses prix avec les autres boutiques.</p><a href="https://www.topachat.com/" target="_blank" rel="noopener noreferrer">Visiter TopAchat →</a></div>
+    <div class="shop"><h3>🛠️ Materiel.net</h3><p>Vendeur spécialisé en informatique et composants. Regarde les offres, les frais de livraison et les garanties selon le produit.</p><a href="https://www.materiel.net/" target="_blank" rel="noopener noreferrer">Visiter Materiel.net →</a></div>
+    <div class="shop"><h3>💻 LDLC</h3><p>Enseigne spécialisée en informatique, avec composants, périphériques et conseils. Pas toujours le moins cher : compare avant d'acheter.</p><a href="https://www.ldlc.com/" target="_blank" rel="noopener noreferrer">Visiter LDLC →</a></div>
+    <div class="shop"><h3>🖥️ Cybertek</h3><p>Vendeur informatique proposant PC, composants et accessoires. Vérifie le modèle exact, le stock et les conditions de livraison.</p><a href="https://www.cybertek.fr/" target="_blank" rel="noopener noreferrer">Visiter Cybertek →</a></div>
+    <div class="shop"><h3>🌍 Hwprice</h3><p>Autre comparateur de composants et de matériel. Vérifie toujours les vendeurs et le coût total avant de choisir une offre.</p><a href="https://www.hwprice.com/fr/" target="_blank" rel="noopener noreferrer">Visiter Hwprice →</a></div>
+  </div>
+  <p class="small muted">Conseil sécurité : sur une marketplace, regarde le nom du vendeur et la mention « vendu et expédié par ». Une offre anormalement basse mérite des vérifications supplémentaires. Les prix et disponibilités changent souvent.</p>
+</section>
+
+<section class="wrap" id="gaming"><div class="eyebrow">Gaming</div><h2>Jouer dans de bonnes conditions</h2><div class="article-body"><h3 id="fps">Améliorer les FPS sans acheter immédiatement</h3><ul><li>Vérifie que le jeu utilise la bonne carte graphique.</li><li>Vérifie les mises à jour officielles du pilote graphique.</li><li>Teste les options les plus coûteuses, comme les ombres et le ray tracing, une par une.</li><li>Ferme les applications inutiles et surveille les températures avec des outils fiables.</li></ul><p class="muted">Les résultats dépendent du jeu, du PC et de la résolution. Note les réglages avant de les modifier pour pouvoir revenir en arrière.</p></div></section>
+
+<section class="wrap" id="composants"><div class="eyebrow">PC & matériel</div><h2>Comprendre les composants</h2>
+  <div class="article-body"><h3 id="gpu">Choisir une carte graphique</h3><p>Compare des tests indépendants réalisés dans les jeux auxquels tu joues, à la résolution de ton écran. Regarde aussi la mémoire vidéo, la consommation, les dimensions et les connecteurs nécessaires. Le nom du modèle seul ne suffit pas pour juger ses performances.</p>
+  <h3 id="cpu">Choisir un processeur</h3><p>Compare les performances en jeu et en multitâche, le prix, la plateforme, la compatibilité avec la carte mère et le coût éventuel d'une mise à niveau. Vérifie le socket et la liste de processeurs compatibles du fabricant de la carte mère.</p>
+  <h3 id="ram">Choisir sa mémoire RAM</h3><p>Vérifie le type de mémoire pris en charge par la carte mère, la capacité souhaitée, le nombre de barrettes et les fréquences compatibles. DDR4 et DDR5 ne sont pas interchangeables.</p>
+  <h3 id="compatibilite">Vérifier la compatibilité d'un PC</h3><ul><li>Processeur et socket compatibles avec la carte mère.</li><li>Type de RAM accepté par la carte mère.</li><li>Carte graphique assez courte pour le boîtier.</li><li>Alimentation de qualité et puissance adaptée à la configuration.</li><li>Refroidissement et espace disponibles dans le boîtier.</li></ul></div>
+</section>
+
+<section class="wrap" id="accessoires"><div class="eyebrow">Accessoires & setup</div><h2>Choisir ses périphériques</h2><div class="article-body"><h3 id="souris">Souris gaming</h3><p>La forme et le confort sont prioritaires. Compare le poids, la taille, les boutons, la qualité du capteur, la connexion et la possibilité de retourner le produit si la prise en main ne convient pas.</p><h3 id="peripheriques">Clavier, casque et tapis</h3><ul><li>Clavier : disposition AZERTY, format, bruit, type de touches et confort.</li><li>Casque : confort, qualité du micro, connexion et compatibilité.</li><li>Tapis : dimensions, surface, stabilité et facilité de nettoyage.</li><li>Support d'écran ou de casque : stabilité, dimensions et charge maximale indiquée par le fabricant.</li></ul></div></section>
+
+<section class="wrap" id="astuces"><div class="eyebrow">Astuces</div><h2>Entretenir et optimiser son PC</h2><div class="article-body"><ul><li>Nettoie régulièrement les filtres à poussière en suivant les consignes du fabricant.</li><li>Garde Windows, les jeux et les pilotes à jour via leurs sources officielles.</li><li>Fais de la place sur le stockage et désinstalle les logiciels inutilisés.</li><li>Évite les logiciels inconnus qui promettent des gains de performances miraculeux.</li><li>Avant une modification matérielle, vérifie la compatibilité et les recommandations du fabricant.</li></ul></div></section>
+
+<section class="wrap" id="guides"><div class="eyebrow">Guide pratique</div><h2>Comparer deux offres correctement</h2><div class="article-body"><h3 id="comparaison">La checklist avant achat</h3><ol><li>Compare la référence complète, pas seulement le nom commercial.</li><li>Vérifie si le produit est neuf, reconditionné ou d'occasion.</li><li>Ajoute les frais de livraison au prix affiché.</li><li>Identifie le vendeur réel si le site est une marketplace.</li><li>Lis les conditions de retour et la garantie.</li><li>Compare les avis récents en gardant un regard critique.</li></ol><p>Une offre un peu plus chère chez un vendeur clairement identifié avec un bon service après-vente peut être préférable à une offre douteuse.</p></div></section>
+
+<section class="wrap" id="apropos"><div class="eyebrow">À propos</div><h2>Bienvenue sur PixelZone</h2><div class="article-body"><p>PixelZone est un site indépendant consacré au gaming, au matériel informatique et aux accessoires. Son objectif : expliquer simplement les caractéristiques, aider à comparer les produits et partager des astuces utiles.</p><p class="muted">Les prix, stocks, caractéristiques et conditions des marchands peuvent changer. Vérifie toujours les informations sur le site du vendeur avant toute décision.</p><p class="small muted">Transparence : PixelZone ne prétend pas proposer le prix le plus bas en permanence. Si des liens affiliés sont ajoutés ultérieurement, ils seront clairement signalés. Aucun lien affilié n'est activé dans cette version.</p></div></section>
+</main>
+
+<footer><div class="wrap"><strong>PIXELZONE</strong><p class="small">Gaming • PC • Accessoires • Conseils</p><p class="small">© <span id="year"></span> PixelZone. Informations à vérifier avant achat.</p></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const search = document.getElementById('search');
+  const cards = [...document.querySelectorAll('#articleGrid .article')];
+  const buttons = [...document.querySelectorAll('[data-filter]')];
+  let category = 'Tous';
+  function filterCards(){
+    const q = search.value.toLowerCase().trim();
+    cards.forEach(card=>{
+      const matchCategory = category === 'Tous' || card.dataset.category === category;
+      const matchText = card.innerText.toLowerCase().includes(q);
+      card.classList.toggle('hidden', !(matchCategory && matchText));
+    });
+  }
+  search.addEventListener('input', filterCards);
+  buttons.forEach(btn=>btn.addEventListener('click',()=>{
+    category = btn.dataset.filter;
+    buttons.forEach(b=>b.classList.toggle('active', b===btn));
+    filterCards();
+  }));
+</script>
+</body>
+</html>
